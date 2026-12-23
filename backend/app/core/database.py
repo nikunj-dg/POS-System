@@ -19,3 +19,6 @@ def check_database_connection() -> bool:
         connection.execute(text("SELECT 1"))
 
     return True
+
+
+from app.models import Category, Product
